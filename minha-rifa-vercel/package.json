@@ -1,0 +1,12 @@
+{
+  "name": "rifa-mp-backend",
+  "version": "1.0.0",
+  "description": "API para gerar PIX do Mercado Pago na rifa.",
+  "main": "api/gerar-pix.js",
+  "scripts": {
+    "start": "vercel dev"
+  },
+  "dependencies": {
+    "mercadopago": "2.0.7"
+  }
+}
